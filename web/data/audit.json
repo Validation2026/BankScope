@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-11-24T23:37:10+00:00",
+  "run_at": "2026-11-25T23:17:04+00:00",
   "steps": [
     {
       "source": "bddk_weekly",
@@ -9,22 +9,8 @@
     },
     {
       "source": "bddk_weekly_history",
-      "status": "partial_backfill",
-      "new_periods": 0,
-      "rechecked_periods": 4,
-      "available_periods": 672,
-      "errors": [
-        {
-          "period_id": "455",
-          "error_type": "ValueError",
-          "error": "Incomplete BDDK credit table"
-        },
-        {
-          "period_id": "454",
-          "error_type": "ValueError",
-          "error": "Incomplete BDDK credit table"
-        }
-      ]
+      "status": "failed_last_verified_retained",
+      "error": "HTTPSConnectionPool(host='www.bddk.gov.tr', port=443): Read timed out. (read timeout=30)"
     },
     {
       "source": "bddk_weekly_other_sections",
@@ -522,6 +508,14 @@
         "2026-11-13"
       ],
       "Mevduat": [
+        "2023-09-15",
+        "2023-09-22",
+        "2023-09-29",
+        "2023-10-06",
+        "2023-10-13",
+        "2023-10-20",
+        "2023-10-27",
+        "2023-11-03",
         "2023-11-10",
         "2023-11-17",
         "2023-11-24",
@@ -682,6 +676,14 @@
         "2026-11-13"
       ],
       "Takipteki Alacaklar": [
+        "2023-09-01",
+        "2023-09-08",
+        "2023-09-15",
+        "2023-09-22",
+        "2023-09-29",
+        "2023-10-06",
+        "2023-10-13",
+        "2023-10-20",
         "2023-10-27",
         "2023-11-03",
         "2023-11-10",
